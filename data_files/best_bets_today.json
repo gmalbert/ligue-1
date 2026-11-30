@@ -1,40 +1,10 @@
 {
   "meta": {
     "sport": "Ligue1",
-    "generated_at": "2026-11-29T16:09:53.057532+00:00",
+    "generated_at": "2026-11-30T20:06:38.725249+00:00",
     "model_version": "1.0.0",
-    "season": "2026"
+    "season": "2026",
+    "notes": "No Ligue1 predictions for 2026-11-30"
   },
-  "bets": [
-    {
-      "game_date": "2026-11-29",
-      "game_time": null,
-      "game": "Monaco @ Lyon",
-      "home_team": "Lyon",
-      "away_team": "Monaco",
-      "bet_type": "Match Result",
-      "pick": "Home Win",
-      "confidence": 0.808,
-      "edge": 0.3636,
-      "tier": "Elite",
-      "odds": 125,
-      "line": null,
-      "league": "Ligue 1"
-    },
-    {
-      "game_date": "2026-11-29",
-      "game_time": null,
-      "game": "Monaco @ Lyon",
-      "home_team": "Lyon",
-      "away_team": "Monaco",
-      "bet_type": "Match Result",
-      "pick": "Home Win",
-      "confidence": 0.808,
-      "edge": 0.3732,
-      "tier": "Elite",
-      "odds": 130,
-      "line": null,
-      "league": "Ligue 1"
-    }
-  ]
+  "bets": []
 }
