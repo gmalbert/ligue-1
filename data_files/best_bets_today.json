@@ -1,10 +1,55 @@
 {
   "meta": {
     "sport": "Ligue1",
-    "generated_at": "2026-12-03T08:47:48.207608+00:00",
+    "generated_at": "2026-12-04T15:49:27.462488+00:00",
     "model_version": "1.0.0",
-    "season": "2026",
-    "notes": "No Ligue1 predictions for 2026-12-03"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-04",
+      "game_time": null,
+      "game": "Paris SG @ Toulouse",
+      "home_team": "Toulouse",
+      "away_team": "Paris SG",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.443,
+      "edge": 0.2763,
+      "tier": "Elite",
+      "odds": 500,
+      "line": null,
+      "league": "Ligue 1"
+    },
+    {
+      "game_date": "2026-12-04",
+      "game_time": null,
+      "game": "Paris SG @ Toulouse",
+      "home_team": "Toulouse",
+      "away_team": "Paris SG",
+      "bet_type": "Match Result",
+      "pick": "Draw",
+      "confidence": 0.267,
+      "edge": 0.0765,
+      "tier": "Strong",
+      "odds": 425,
+      "line": null,
+      "league": "Ligue 1"
+    },
+    {
+      "game_date": "2026-12-04",
+      "game_time": null,
+      "game": "Paris SG @ Toulouse",
+      "home_team": "Toulouse",
+      "away_team": "Paris SG",
+      "bet_type": "Match Result",
+      "pick": "Draw",
+      "confidence": 0.749,
+      "edge": 0.5585,
+      "tier": "Elite",
+      "odds": 425,
+      "line": null,
+      "league": "Ligue 1"
+    }
+  ]
 }
