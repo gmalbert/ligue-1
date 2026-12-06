@@ -1,21 +1,15 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
-2026-12-05,Lille,Partly cloudy,7.3,0.0,9.7
-2026-12-05,Monaco,Partly cloudy,13.3,0.0,10.0
-2026-12-05,Racing Club de Lens,N/A,,,
-2026-12-05,Strasbourg,Partly cloudy,2.9,0.0,6.8
-2026-12-05,Paris FC,N/A,,,
-2026-12-06,ES Troyes AC,N/A,,,
 2026-12-06,Stade Rennais FC 1901,N/A,,,
-2026-12-06,Marseille,Clear,16.4,0.0,10.5
-2026-12-11,Auxerre,Rainy,8.0,4.2,31.6
-2026-12-12,Paris SG,Partly cloudy,6.3,0.0,24.0
-2026-12-12,Nice,Rainy,14.3,1.65,13.8
-2026-12-12,Angers,Partly cloudy,8.0,0.0,25.9
-2026-12-12,Brest,Partly cloudy,9.5,0.0,7.6
-2026-12-12,Le Havre,Partly cloudy,8.7,0.0,28.3
-2026-12-13,Lorient,Partly cloudy,7.9,0.0,11.7
+2026-12-06,Marseille,Clear,17.1,0.0,10.5
+2026-12-11,Auxerre,Partly cloudy,10.5,1.05,23.7
+2026-12-12,Paris SG,Foggy,6.5,0.0,5.6
+2026-12-12,Nice,Partly cloudy,12.4,0.0,14.3
+2026-12-12,Angers,Partly cloudy,6.6,0.0,5.9
+2026-12-12,Brest,Foggy,9.7,0.0,6.6
+2026-12-12,Le Havre,Showers,8.5,2.4,13.0
+2026-12-13,Lorient,Foggy,8.8,0.0,10.7
 2026-12-13,Stade Rennais FC 1901,N/A,,,
-2026-12-13,Lyon,Partly cloudy,3.1,0.0,13.5
+2026-12-13,Lyon,Partly cloudy,2.0,0.0,16.8
 2027-01-02,Brest,N/A,,,
 2027-01-02,ES Troyes AC,N/A,,,
 2027-01-02,Toulouse,N/A,,,
