@@ -1,13 +1,13 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh
-2026-12-11,Auxerre,Rainy,10.7,2.1,16.3
-2026-12-12,Paris SG,Rainy,9.8,0.5,9.8
-2026-12-12,Nice,Partly cloudy,16.4,0.0,11.6
-2026-12-12,Angers,Rainy,12.6,1.5,19.5
-2026-12-12,Brest,Rainy,11.9,0.4,12.8
-2026-12-12,Le Havre,Rainy,11.2,2.1,16.8
-2026-12-13,Lorient,Rainy,13.3,0.9,23.1
+2026-12-11,Auxerre,Showers,9.2,2.4,18.3
+2026-12-12,Paris SG,Rainy,9.2,1.2,10.0
+2026-12-12,Nice,Clear,16.0,0.0,10.5
+2026-12-12,Angers,Rainy,11.9,1.8,10.7
+2026-12-12,Brest,Rainy,12.4,1.78,14.9
+2026-12-12,Le Havre,Rainy,11.1,0.9,10.5
+2026-12-13,Lorient,Rainy,13.1,0.9,16.8
 2026-12-13,Stade Rennais FC 1901,N/A,,,
-2026-12-13,Lyon,Rainy,9.1,7.3,6.1
+2026-12-13,Lyon,Rainy,7.2,4.2,4.7
 2027-01-02,Brest,N/A,,,
 2027-01-02,ES Troyes AC,N/A,,,
 2027-01-02,Toulouse,N/A,,,

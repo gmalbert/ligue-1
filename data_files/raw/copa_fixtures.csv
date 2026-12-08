@@ -151,7 +151,7 @@ MatchDate,TeamName
 2026-11-15,St Martin Tatinghem
 2026-11-15,Pontarlier
 2026-11-15,Massay
-2026-11-15,AS Cannes
+2026-11-15,Saint-Étienne
 2026-11-15,Furiani-Agliani
 2026-11-15,Olympique Marcquois
 2026-11-15,Red Star FC 93
@@ -159,14 +159,13 @@ MatchDate,TeamName
 2026-11-15,FC Limonest
 2026-11-15,Trelissac FC
 2026-11-15,Juventus Papus
-2026-11-15,La Tamponnaise
 2026-11-15,Metz
 2026-11-15,Stade Laval
 2026-11-15,Bourges Foot
 2026-11-15,Saint-Pryvé Saint Hilaire
-2026-11-15,Saint-Étienne
 2026-11-15,Nimes
-2026-11-15,Nantes
+2026-11-15,La Tamponnaise
+2026-11-15,Racing Club de France
 2026-11-15,Plabennec
 2026-11-15,Baume-Les-Dames
 2026-11-15,Maisons-Alfort
@@ -178,50 +177,52 @@ MatchDate,TeamName
 2026-11-15,Vermelles
 2026-11-15,Vannes OC
 2026-11-15,USF Fecamp
-2026-11-15,Racing Club de France
+2026-11-15,AS Cannes
+2026-11-15,Nantes
 2026-11-15,Saint-Pauloise FC
-2026-11-27,Le Puy
-2026-11-27,Caen
 2026-11-27,Valenciennes
 2026-11-27,Pays de Saint-Omer
-2026-11-27,AS Cannes
+2026-11-27,Caen
+2026-11-27,Le Puy
 2026-11-27,Le Pays Du Valois
-2026-11-28,Siroco Les Abymes
-2026-11-28,Pontarlier
+2026-11-27,AS Cannes
 2026-11-28,Epinal
-2026-11-28,Reims
 2026-11-28,Tremblay
 2026-11-28,Rives 82
-2026-11-28,SC Amiens
-2026-11-28,Versailles 78
-2026-11-28,Red Star FC 93
 2026-11-28,Olympique Charleville Prix AM
-2026-11-28,Club Franciscain
 2026-11-28,Bayonne
-2026-12-18,Bayonne
-2026-12-18,Nantes
-2026-12-18,Lorient
-2026-12-18,Strasbourg
+2026-11-28,Reims
+2026-11-28,Red Star FC 93
+2026-11-28,Versailles 78
+2026-11-28,SC Amiens
+2026-11-28,Siroco Les Abymes
+2026-11-28,Club Franciscain
+2026-11-28,Pontarlier
 2026-12-18,Toulouse
-2026-12-18,Red Star FC 93
 2026-12-18,Angers
+2026-12-18,Red Star FC 93
+2026-12-18,Saint-Étienne
+2026-12-18,Strasbourg
+2026-12-18,Nantes
 2026-12-18,Pontarlier
 2026-12-18,Versailles 78
 2026-12-18,Stade Bordelais
 2026-12-18,Oberlauterbach
-2026-12-18,Nice
 2026-12-18,Clermont
-2026-12-18,Saint-Étienne
+2026-12-18,Bayonne
+2026-12-18,Nimes
+2026-12-18,Nice
+2026-12-18,AS Cannes
+2026-12-18,Lorient
 2026-12-19,Rouen
 2026-12-19,Brest
-2026-12-19,Orléans
 2026-12-19,La Tamponnaise
 2026-12-19,Annecy
 2026-12-19,Epinal
 2026-12-19,St-Ouen L'Aumone
 2026-12-19,US Quevilly
 2026-12-19,Le Mans
-2026-12-19,AS Cannes
+2026-12-19,Orléans
 2026-12-19,Troyes
 2026-12-19,Paris SG
 2026-12-19,ES Thaon
@@ -229,17 +230,16 @@ MatchDate,TeamName
 2026-12-19,FC Chambly
 2026-12-19,FC Limonest
 2026-12-19,Montpellier
-2026-12-19,Nimes
 2026-12-19,Saint-Pryvé Saint Hilaire
 2026-12-19,Reims
 2026-12-19,Chateaubriant
 2026-12-19,Lannion
 2026-12-19,Racing Club de France
+2026-12-19,Auxerre
 2026-12-19,St Paul en Jarez
-2026-12-19,Union Cosnoise
 2026-12-19,Saint-Pierre Milizac
 2026-12-19,Le Havre
-2026-12-19,Auxerre
+2026-12-19,Union Cosnoise
 2026-12-20,Monaco
 2026-12-20,Racing Besancon
 2026-12-20,Concarneau
