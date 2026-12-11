@@ -1,10 +1,70 @@
 {
   "meta": {
     "sport": "Ligue1",
-    "generated_at": "2026-12-09T22:39:33.272259+00:00",
+    "generated_at": "2026-12-11T00:23:13.365419+00:00",
     "model_version": "1.0.0",
-    "season": "2026",
-    "notes": "No Ligue1 predictions for 2026-12-09"
+    "season": "2026"
   },
-  "bets": []
+  "bets": [
+    {
+      "game_date": "2026-12-11",
+      "game_time": null,
+      "game": "Toulouse @ Auxerre",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.446,
+      "edge": 0.196,
+      "tier": "Elite",
+      "odds": 300,
+      "line": null,
+      "league": "Ligue 1"
+    },
+    {
+      "game_date": "2026-12-11",
+      "game_time": null,
+      "game": "Toulouse @ Auxerre",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "bet_type": "Match Result",
+      "pick": "Home Win",
+      "confidence": 0.446,
+      "edge": 0.1928,
+      "tier": "Elite",
+      "odds": 295,
+      "line": null,
+      "league": "Ligue 1"
+    },
+    {
+      "game_date": "2026-12-11",
+      "game_time": null,
+      "game": "Toulouse @ Auxerre",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "bet_type": "Match Result",
+      "pick": "Draw",
+      "confidence": 0.605,
+      "edge": 0.3347,
+      "tier": "Elite",
+      "odds": 270,
+      "line": null,
+      "league": "Ligue 1"
+    },
+    {
+      "game_date": "2026-12-11",
+      "game_time": null,
+      "game": "Toulouse @ Auxerre",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "bet_type": "Match Result",
+      "pick": "Draw",
+      "confidence": 0.605,
+      "edge": 0.3418,
+      "tier": "Elite",
+      "odds": 280,
+      "line": null,
+      "league": "Ligue 1"
+    }
+  ]
 }
