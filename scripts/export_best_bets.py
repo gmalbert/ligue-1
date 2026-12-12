@@ -32,7 +32,6 @@ def _write(bets: list, notes: str = "") -> None:
             "generated_at": datetime.now(timezone.utc).isoformat(),
             "model_version": MODEL_VERSION,
             "season": SEASON,
-            "model_versions": sorted(today_preds["ModelVersion"].astype(str).unique().tolist()),
         },
         "bets": bets,
     }
