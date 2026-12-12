@@ -25,6 +25,9 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r requirements.txt
+ 
+      - name: Run publication contract regression tests
+        run: python -m unittest discover -s tests -p "test_export_contract.py"
 
       # ── Data fetch ──────────────────────────────────────────────────────
 
@@ -131,7 +134,6 @@ jobs:
       # ── Export best bets for Sports Picks Grid aggregator ───────────────
       - name: Export best bets for Sports Picks Grid
         run: python scripts/export_best_bets.py
-        continue-on-error: true
         env:
           PYTHONPATH: ${{ github.workspace }}
 
