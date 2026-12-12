@@ -131,7 +131,6 @@ jobs:
       # ── Export best bets for Sports Picks Grid aggregator ───────────────
       - name: Export best bets for Sports Picks Grid
         run: python scripts/export_best_bets.py
-        continue-on-error: true
         env:
           PYTHONPATH: ${{ github.workspace }}
 
