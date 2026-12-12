@@ -25,6 +25,9 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r requirements.txt
+ 
+      - name: Run publication contract regression tests
+        run: python -m unittest discover -s tests -p "test_export_contract.py"
 
       # ── Data fetch ──────────────────────────────────────────────────────
 
