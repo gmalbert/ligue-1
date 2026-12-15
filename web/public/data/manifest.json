@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:20:26.397534+00:00",
-  "source_revision": "e183aa58927dd9115a9bd909251f0a9997d1ed0d",
+  "generated_at": "2026-12-15T03:28:29.636810+00:00",
+  "source_revision": "5f165f4fe4197123eb7c090c44814ff91bce12c9",
   "league": {
     "key": "ligue-1",
     "display_name": "Ligue 1",
@@ -20,22 +20,22 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 17946,
-      "sha256": "82031d0b989eefd99f137051937ca0eecd275d1fc29667a3c6231b4f6917e0a1"
+      "sha256": "fad4aa9955880e36bf0ff15c326fa6bcc68402ed483a1fe4288eb54e4c00a435"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 192242,
-      "sha256": "54eee367e5e027dc963851f6e62a091a5f3da9f34d1142421549a32342a4dd03"
+      "bytes": 192264,
+      "sha256": "3bb924a73ec83a05e5c2255713b63792f73b7c31d9610879d17526650e22ff97"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 1934,
-      "sha256": "feebc741fde475ee965af73193b4a463073951ac7b709348639c207d7c9a6c8c"
+      "bytes": 1897,
+      "sha256": "36bf71854cf39075eb7d07eede8a065338f0d4bcdc236b4e05e6b8a59c2b6aa4"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 764,
-      "sha256": "727fcd94adf55c4fbade5fd064d15cd16d038a9d7c1018e50ebb11f3d9cd0040"
+      "bytes": 765,
+      "sha256": "a1dea5c01c5f5439e505199602fe83bf8c9cdf953c95fafb9363eb26db69304a"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
@@ -45,11 +45,11 @@
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 449,
-      "sha256": "d21214b37f54e60f56fd60853347e8e714e24a4bf7ced0ea8ddb7a3bd8f92404"
+      "sha256": "1a4ba2d2766c860b8e899172fa548da518715938b5d1e2745922409dd8161305"
     },
     "teams": {
       "url": "/data/teams.json",
-      "count": 33
+      "count": 34
     }
   }
 }

@@ -1,34 +1,35 @@
 #,Team,Form,Pts (L5)
-1,Auxerre,DLWWW,10
-2,Paris SG,WDWWL,10
-3,Strasbourg,WLDWW,10
-4,Rennes,WWLWL,9
-5,Lyon,WWWLL,9
-6,Paris FC,WLWLW,9
-7,Toulouse,LDWWD,8
-8,Lens,DDWLW,8
-9,Lille,DWDWL,8
-10,Marseille,LDLWW,7
-11,Lorient,WLDWL,7
-12,Caen,WDWLL,7
-13,Bastia,LWLWL,6
-14,Le Havre,DDDLW,6
-15,St Etienne,WLLWL,6
-16,Monaco,DDWLL,5
-17,Ajaccio,DLLLW,4
-18,Nancy,DLLLW,4
-19,Nantes,LLWLD,4
-20,Nimes,LDWLL,4
-21,Nice,DDDLD,4
-22,Reims,WDLLL,4
-23,Bordeaux,LLLDW,4
-24,Ajaccio GFCO,LWLLL,3
-25,Amiens,LDDLD,3
-26,Angers,DLLDD,3
-27,Dijon,LLLLW,3
-28,Guingamp,LDDDL,3
-29,Clermont,LWLLL,3
-30,Brest,DLLLD,2
-31,Metz,LDLLD,2
-32,Troyes,LLDLD,2
-33,Montpellier,LDLLL,1
+1,Paris SG,WWWWW,15
+2,Marseille,WLWWW,12
+3,Lorient,WDLWW,10
+4,Brest,WWWLL,9
+5,Monaco,DDWWL,8
+6,Toulouse,WDWLD,8
+7,Le Mans,DWWDL,8
+8,Paris FC,WWLDL,7
+9,Lens,LDWLW,7
+10,Caen,WDWLL,7
+11,Rennes,LDLWW,7
+12,Le Havre,LLLWW,6
+13,St Etienne,WLLWL,6
+14,Nice,WLWLL,6
+15,Troyes,LWLLW,6
+16,Lyon,LWLWL,6
+17,Bastia,LWLWL,6
+18,Ajaccio,DLLLW,4
+19,Reims,WDLLL,4
+20,Nancy,DLLLW,4
+21,Nimes,LDWLL,4
+22,Nantes,LLWLD,4
+23,Lille,WLLDL,4
+24,Bordeaux,LLLDW,4
+25,Ajaccio GFCO,LWLLL,3
+26,Angers,LLLLW,3
+27,Guingamp,LDDDL,3
+28,Dijon,LLLLW,3
+29,Amiens,LDDLD,3
+30,Clermont,LWLLL,3
+31,Auxerre,LDLDD,3
+32,Strasbourg,LLWLL,3
+33,Metz,LDLLD,2
+34,Montpellier,LDLLL,1

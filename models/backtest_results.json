@@ -10,7 +10,7 @@
   "market_brier_score": 0.6109,
   "log_loss": 1.0188,
   "market_log_loss": 1.0189,
-  "calibration_error": 0.0506,
+  "calibration_error": 0.0509,
   "draw_recall": 0.0,
   "f1_macro": 0.3086,
   "market_accuracy_delta": 0.0,
