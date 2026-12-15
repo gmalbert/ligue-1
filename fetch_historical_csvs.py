@@ -39,6 +39,7 @@ SEASONS: dict[str, str] = {
     "2324": "2023-24",
     "2425": "2024-25",
     "2526": "2025-26",
+    "2627": "2026-27",
 }
 
 # Ligue-1 uses FR1.csv (not SP1.csv which is La Liga)
