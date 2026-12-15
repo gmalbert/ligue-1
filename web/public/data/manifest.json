@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T03:13:49.953317+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "ligue-1",
+    "display_name": "Ligue 1",
+    "theme": {
+      "primary": "#EF0000",
+      "primary_dark": "#A50000",
+      "sidebar": "#fbf4f4",
+      "page": "#ffffff",
+      "border": "#ecdcdc",
+      "muted": "#6b7280"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": "/data/logo.png"
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 18726,
+      "sha256": "08229dabaaedc7f01a754f770702d00cc6ed0c43895198ec100102a22c3a3f53"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 181108,
+      "sha256": "9914d0fe59438b4f17d89cba016eee1f0d9cdb6f26ec392a11c06a9121a9f919"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 1934,
+      "sha256": "feebc741fde475ee965af73193b4a463073951ac7b709348639c207d7c9a6c8c"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 764,
+      "sha256": "727fcd94adf55c4fbade5fd064d15cd16d038a9d7c1018e50ebb11f3d9cd0040"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 19,
+      "sha256": "9c9729d235cfd4897778afaf5651db6b7e91ca68f8c5d052d66de5e09734d668"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 512,
+      "sha256": "f1191cf7530c9fe7d5bdd2cafc38ba5f560aa345b35619a9981077175959ce31"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 33
+    }
+  }
+}

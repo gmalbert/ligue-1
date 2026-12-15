@@ -14,3 +14,7 @@ fpdf2>=2.7.0
 schedule>=1.2.0
 torch>=2.0.0
 cloudscraper>=1.2.71
+# Shared core powering the static-site exporter (risk contract, goal markets,
+# bet-value thresholds). Pinned like the other Pages consumers; the static
+# build needs Python >= 3.12 (see .github/workflows/nightly.yml).
+pitch-oracle-core @ git+https://github.com/gmalbert/pitch-oracle-core.git@a4554b82f5032016c6f74261b595830b132237ed

@@ -137,6 +137,18 @@
       "latitude": 48.2978,
       "longitude": 4.0744,
       "description": "Stade de l'Aube"
+    },
+    {
+      "team": "Le Mans",
+      "latitude": 47.9591,
+      "longitude": 0.2234,
+      "description": "Stade Marie-Marvingt"
+    },
+    {
+      "team": "Paris FC",
+      "latitude": 48.8431,
+      "longitude": 2.2528,
+      "description": "Stade Jean-Bouin"
     }
   ]
 }

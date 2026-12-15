@@ -24,10 +24,14 @@ env/
 # Secrets
 .streamlit/secrets.toml
 
-# Models (large binaries — regenerate with train_models.py)
+# Models (large binaries - regenerate with train_models.py)
 models/*.pkl
 models/*.pt
 models/*.pth
+
+# Web (React static site - built by Cloudflare Pages, never committed)
+web/node_modules/
+.wrangler/
 
 # Generated local runtime state
 logs/

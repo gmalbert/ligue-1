@@ -15,7 +15,9 @@ Called by: automation/nightly_pipeline.py
 from __future__ import annotations
 
 import time
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -48,13 +50,39 @@ STADIUM_COORDS: dict[str, tuple[float, float]] = {
     "Metz":                      (49.1099,  6.1603),   # Stade Saint-Symphorien
     "Auxerre":                   (47.7978,  3.5683),   # Stade de l'Abbé-Deschamps
     "Troyes":                    (48.2978,  4.0744),   # Stade de l'Aube
+    # 2026-27 promoted clubs
+    "Le Mans":                   (47.9591,  0.2234),   # Stade Marie-Marvingt
+    "Paris FC":                  (48.8431,  2.2528),   # Stade Jean-Bouin
 }
 
 # ── Helpers ────────────────────────────────────────────────────────────────
 
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
-DAILY_PARAMS  = "temperature_2m_max,precipitation_sum,windspeed_10m_max,weathercode"
-OUTPUT_COLUMNS = ["Date", "HomeTeam", "WeatherDesc", "TempMaxC", "PrecipMM", "WindKmh"]
+# Open-Meteo's current daily variable names use underscores.  The legacy
+# `weathercode` and `windspeed_10m_max` names cause a 400 response.
+DAILY_PARAMS = "temperature_2m_max,precipitation_sum,wind_speed_10m_max,weather_code"
+HOURLY_PARAMS = "relative_humidity_2m"
+OUTPUT_COLUMNS = ["Date", "HomeTeam", "WeatherDesc", "TempMaxC", "PrecipMM", "WindKmh", "HumidityPct"]
+# The public Forecast API supports up to 16 days, including today.
+MAX_FORECAST_DAYS = 16
+FORECAST_TIMEZONE = ZoneInfo("Europe/Paris")
+
+
+def _empty_weather() -> dict:
+    """Return the placeholder used when a forecast is unavailable."""
+    return {"WeatherDesc": "N/A", "TempMaxC": None, "PrecipMM": None,
+            "WindKmh": None, "HumidityPct": None}
+
+
+def _is_within_forecast_window(match_date: str, today: date | None = None) -> bool:
+    """Return whether match_date is covered by Open-Meteo's forecast range."""
+    try:
+        fixture_date = date.fromisoformat(match_date)
+    except ValueError:
+        return False
+
+    today = today or datetime.now(FORECAST_TIMEZONE).date()
+    return today <= fixture_date < today + timedelta(days=MAX_FORECAST_DAYS)
 
 
 def _get_coords(team: str) -> tuple[float, float] | None:
@@ -81,39 +109,66 @@ def _weather_description(code: int) -> str:
     return "Unknown"
 
 
+def _humidity_at_16h(hourly: dict) -> float | None:
+    """Relative humidity (%) at 16:00 local time, mirroring the shared core.
+
+    Kickoff-weather context matters more than a daily average; fall back to
+    the day's mean when the hourly series is missing.
+    """
+    times = hourly.get("time") or []
+    values = hourly.get("relative_humidity_2m") or []
+    if not times or not values or len(times) != len(values):
+        numeric = [float(v) for v in values if v is not None]
+        return round(sum(numeric) / len(numeric), 1) if numeric else None
+
+    target_idx, best_delta = 0, None
+    for i, stamp in enumerate(times):
+        try:
+            hour = int(str(stamp)[11:13])
+        except (ValueError, IndexError):
+            continue
+        delta = abs(hour - 16)
+        if best_delta is None or delta < best_delta:
+            target_idx, best_delta = i, delta
+    value = values[target_idx]
+    return round(float(value), 1) if value is not None else None
+
+
 def fetch_fixture_weather(home_team: str, match_date: str) -> dict:
     """Fetch single-day forecast for a fixture. Returns a weather dict."""
+    if not _is_within_forecast_window(match_date):
+        return _empty_weather()
+
     coords = _get_coords(home_team)
     if coords is None:
-        return {
-            "WeatherDesc": "N/A",
-            "TempMaxC": None,
-            "PrecipMM": None,
-            "WindKmh": None,
-        }
+        return _empty_weather()
 
     lat, lon = coords
     params = {
         "latitude":         lat,
         "longitude":        lon,
         "daily":            DAILY_PARAMS,
+        "hourly":           HOURLY_PARAMS,
         "timezone":         "Europe/Paris",
+        "wind_speed_unit":  "kmh",
         "start_date":       match_date,
         "end_date":         match_date,
     }
     try:
         resp = request_with_retry(FORECAST_URL, params=params, timeout=10)
-        data = resp.json().get("daily", {})
-        code = data.get("weathercode", [None])[0]
+        payload = resp.json()
+        data = payload.get("daily", {})
+        code = data.get("weather_code", [None])[0]
         return {
             "WeatherDesc": _weather_description(int(code)) if code is not None else "N/A",
             "TempMaxC":    data.get("temperature_2m_max", [None])[0],
             "PrecipMM":    data.get("precipitation_sum", [None])[0],
-            "WindKmh":     data.get("windspeed_10m_max", [None])[0],
+            "WindKmh":     data.get("wind_speed_10m_max", [None])[0],
+            "HumidityPct": _humidity_at_16h(payload.get("hourly", {})),
         }
     except Exception as exc:  # noqa: BLE001
-        print(f"  ⚠ Weather fetch failed for {home_team} on {match_date}: {exc}")
-        return {"WeatherDesc": "N/A", "TempMaxC": None, "PrecipMM": None, "WindKmh": None}
+        print(f"  WARNING: weather fetch failed for {home_team} on {match_date}: {exc}")
+        return _empty_weather()
 
 
 def fetch_all_weather(
@@ -123,7 +178,7 @@ def fetch_all_weather(
     """Fetch forecast weather for all upcoming fixtures and write CSV."""
     fixtures_p = Path(fixtures_path)
     if not fixtures_p.exists():
-        print(f"✗ Fixtures file not found: {fixtures_path}")
+        print(f"  ERROR: fixtures file not found: {fixtures_path}")
         return
 
     df = pd.read_csv(fixtures_path)
@@ -136,12 +191,17 @@ def fetch_all_weather(
     date_col = next((c for c in ["Date", "MatchDate", "date"] if c in df.columns), None)
     home_col = next((c for c in ["HomeTeam", "home_team", "home"] if c in df.columns), None)
     if date_col is None or home_col is None:
-        print("  ✗ Could not find Date/HomeTeam columns in fixtures.")
+        print("  ERROR: could not find Date/HomeTeam columns in fixtures.")
         return
 
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     rows: list[dict] = []
-    print(f"  Fetching weather for {len(df)} fixtures…")
+    fixture_dates = df[date_col].astype(str).str[:10]
+    within_window = fixture_dates.map(_is_within_forecast_window)
+    print(
+        f"  Fetching weather for {within_window.sum()} of {len(df)} fixtures "
+        f"within the {MAX_FORECAST_DAYS}-day forecast window..."
+    )
 
     for _, row in df.iterrows():
         match_date = str(row[date_col])[:10]          # YYYY-MM-DD
@@ -152,11 +212,12 @@ def fetch_all_weather(
             "HomeTeam":  home_team,
             **weather,
         })
-        time.sleep(0.05)   # polite rate limiting (Open-Meteo allows 10k/day free)
+        if within_window.iloc[len(rows) - 1]:
+            time.sleep(0.05)   # polite rate limiting (Open-Meteo allows 10k/day free)
 
     out_df = pd.DataFrame(rows, columns=OUTPUT_COLUMNS)
     out_df.to_csv(out_path, index=False)
-    print(f"  Saved {len(out_df)} rows → {out_path}")
+    print(f"  Saved {len(out_df)} rows -> {out_path}")
 
 
 if __name__ == "__main__":

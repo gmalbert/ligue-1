@@ -1,0 +1,8 @@
+# Cloudflare Pages build configuration for the Git-connected Pitch Oracle
+# Ligue 1 project. Pages reads this file for the settings it supports;
+# the build command and root directory are dashboard settings (root `web`,
+# build `npm ci && npm run build`).
+
+name = "pitch-oracle-ligue-1"
+compatibility_date = "2026-12-14"
+pages_build_output_dir = "web/dist"
