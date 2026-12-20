@@ -1,13 +1,13 @@
 Date,HomeTeam,WeatherDesc,TempMaxC,PrecipMM,WindKmh,HumidityPct
-2027-01-02,Brest,Rainy,12.9,4.8,41.4,94.0
-2027-01-02,Troyes,Rainy,11.4,7.4,34.3,85.0
-2027-01-02,Toulouse,Rainy,13.2,3.0,27.0,80.0
-2027-01-02,Monaco,Partly cloudy,11.4,0.0,7.5,48.0
-2027-01-02,Lorient,Rainy,13.5,2.4,41.3,91.0
-2027-01-03,Le Mans,Rainy,10.1,4.27,47.3,75.0
-2027-01-03,Paris FC,Rainy,10.4,3.38,36.2,73.0
-2027-01-03,Lille,N/A,,,,
-2027-01-03,Lens,N/A,,,,
+2027-01-02,Brest,Rainy,11.8,6.6,28.2,91.0
+2027-01-02,Troyes,Rainy,4.6,0.4,13.6,76.0
+2027-01-02,Toulouse,Rainy,8.0,6.0,17.7,78.0
+2027-01-02,Monaco,Foggy,12.2,0.0,7.1,54.0
+2027-01-02,Lorient,Rainy,11.8,3.6,23.8,91.0
+2027-01-03,Le Mans,Rainy,9.5,1.6,23.3,73.0
+2027-01-03,Paris FC,Rainy,8.4,5.6,20.2,84.0
+2027-01-03,Lille,Rainy,7.7,5.8,17.9,83.0
+2027-01-03,Lens,Rainy,7.9,2.8,19.3,85.0
 2027-01-15,Marseille,N/A,,,,
 2027-01-16,Angers,N/A,,,,
 2027-01-16,Rennes,N/A,,,,
