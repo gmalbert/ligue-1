@@ -152,9 +152,8 @@ MatchDate,TeamName
 2026-11-15,US Marseille Endoume
 2026-11-15,Paris 13 Atletico
 2026-11-15,Olympique Charleville Prix AM
-2026-11-15,La Tamponnaise
-2026-11-15,Chamois Niortais FC
 2026-11-15,Neslois
+2026-11-15,Chamois Niortais FC
 2026-11-15,FC Limonest
 2026-11-15,Trelissac FC
 2026-11-15,Juventus Papus
@@ -178,44 +177,45 @@ MatchDate,TeamName
 2026-11-15,USF Fecamp
 2026-11-15,AS Cannes
 2026-11-15,Saint-Étienne
+2026-11-15,La Tamponnaise
 2026-11-15,Rives 82
 2026-11-15,Riom
 2026-11-27,Le Pays Du Valois
+2026-11-27,Caen
 2026-11-27,Valenciennes
 2026-11-27,Le Puy
-2026-11-27,Caen
 2026-11-27,AS Cannes
 2026-11-27,Pays de Saint-Omer
-2026-11-28,Reims
-2026-11-28,Red Star FC 93
 2026-11-28,Versailles 78
+2026-11-28,SC Amiens
+2026-11-28,Red Star FC 93
+2026-11-28,Reims
 2026-11-28,Bayonne
-2026-11-28,Pontarlier
+2026-11-28,Epinal
 2026-11-28,Tremblay
 2026-11-28,Rives 82
 2026-11-28,Olympique Charleville Prix AM
-2026-11-28,Epinal
-2026-11-28,SC Amiens
-2026-11-28,Club Franciscain
+2026-11-28,Pontarlier
 2026-11-28,Siroco Les Abymes
-2026-12-18,Red Star FC 93
+2026-11-28,Club Franciscain
+2026-12-18,Lorient
 2026-12-18,Pontarlier
 2026-12-18,Versailles 78
 2026-12-18,Stade Bordelais
 2026-12-18,Oberlauterbach
 2026-12-18,Clermont
 2026-12-18,Bayonne
+2026-12-18,Strasbourg
 2026-12-18,Reims
-2026-12-18,Angers
-2026-12-18,Nimes
+2026-12-18,Nice
 2026-12-18,Toulouse
 2026-12-18,AS Cannes
 2026-12-18,Rouen
+2026-12-18,Angers
+2026-12-18,Red Star FC 93
 2026-12-18,Saint-Étienne
 2026-12-18,Nantes
-2026-12-18,Lorient
-2026-12-18,Strasbourg
-2026-12-18,Nice
+2026-12-18,Nimes
 2026-12-19,FC Chambly
 2026-12-19,Les Ulis
 2026-12-19,ES Thaon
@@ -230,46 +230,47 @@ MatchDate,TeamName
 2026-12-19,Orléans
 2026-12-19,Brest
 2026-12-19,Le Mans
+2026-12-19,Montpellier
 2026-12-19,Le Havre
-2026-12-19,Troyes
 2026-12-19,Auxerre
 2026-12-19,Paris SG
+2026-12-19,Saint-Pierre Milizac
 2026-12-19,St Paul en Jarez
 2026-12-19,Racing Club de France
 2026-12-19,Lannion
 2026-12-19,Chateaubriant
-2026-12-19,Montpellier
-2026-12-19,Saint-Pierre Milizac
+2026-12-19,Troyes
 2026-12-20,Marseille
-2026-12-20,Sochaux
-2026-12-20,Lille
-2026-12-20,FC Fleury 91
-2026-12-20,Pays de Saint-Omer
-2026-12-20,Riviera
+2026-12-20,AS Nancy Lorraine
+2026-12-20,Rennes
+2026-12-20,Anglet Genets
 2026-12-20,US Marseille Endoume
 2026-12-20,Lens
-2026-12-20,Rennes
-2026-12-20,Sablé FC
-2026-12-20,AS Nancy Lorraine
+2026-12-20,FC Fleury 91
+2026-12-20,Lille
 2026-12-20,Bressuire
-2026-12-20,Paris FC
+2026-12-20,Sochaux
+2026-12-20,Valenciennes
+2026-12-20,Riviera
+2026-12-20,Sablé FC
+2026-12-20,Lyon
 2026-12-20,Castanet
 2026-12-20,Reipertswiller
 2026-12-20,Bourg-Peronnas
 2026-12-20,Monaco
 2026-12-20,Racing Besancon
 2026-12-20,Concarneau
-2026-12-20,Anglet Genets
-2026-12-20,Lyon
-2026-12-20,Valenciennes
-2027-01-08,Lyon
+2026-12-20,Paris FC
+2026-12-20,Pays de Saint-Omer
 2027-01-08,US Marseille Endoume
+2027-01-08,Lyon
+2027-01-08,Montpellier
+2027-01-08,Nimes
 2027-01-09,Troyes
+2027-01-09,Rennes
 2027-01-09,Le Havre
-2027-01-09,Montpellier
 2027-01-09,Annecy
 2027-01-09,Auxerre
-2027-01-09,Rennes
 2027-01-09,Versailles 78
 2027-01-09,Le Mans
 2027-01-09,Saint-Étienne
@@ -281,7 +282,6 @@ MatchDate,TeamName
 2027-01-09,Lens
 2027-01-09,Brest
 2027-01-09,Strasbourg
-2027-01-09,Nimes
 2027-01-09,Anglet Genets
 2027-01-09,Paris SG
 2027-01-10,Nice
