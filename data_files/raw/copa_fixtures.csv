@@ -266,15 +266,14 @@ MatchDate,TeamName
 2027-01-08,Lyon
 2027-01-08,Montpellier
 2027-01-08,Nimes
-2027-01-09,Troyes
-2027-01-09,Rennes
-2027-01-09,Le Havre
-2027-01-09,Annecy
 2027-01-09,Auxerre
-2027-01-09,Versailles 78
+2027-01-09,Le Havre
 2027-01-09,Le Mans
+2027-01-09,Annecy
+2027-01-09,Rennes
 2027-01-09,Saint-Étienne
-2027-01-09,TBD Home
+2027-01-09,Paris SG
+2027-01-09,Troyes
 2027-01-09,Concarneau
 2027-01-09,Reims
 2027-01-09,Racing Besancon
@@ -282,8 +281,9 @@ MatchDate,TeamName
 2027-01-09,Lens
 2027-01-09,Brest
 2027-01-09,Strasbourg
+2027-01-09,Clermont
 2027-01-09,Anglet Genets
-2027-01-09,Paris SG
+2027-01-09,Versailles 78
 2027-01-10,Nice
 2027-01-10,Monaco
 2027-01-10,Les Ulis
