@@ -54,6 +54,15 @@ class FixedDateTime(datetime):
 
 
 class ExportPathTests(unittest.TestCase):
+    def test_production_is_held(self):
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "best_bets_today.json"
+            with patch.object(exporter, "OUT_PATH", output):
+                exporter.main()
+            payload = json.loads(output.read_text())
+            self.assertEqual(payload["status"], "release_hold")
+            self.assertEqual(payload["bets"], [])
+
     def run_export(self, predictions):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -75,7 +84,7 @@ class ExportPathTests(unittest.TestCase):
             with patch.object(exporter, "PREDS_PATH", preds_path), patch.object(exporter, "ODDS_PATH", odds_path), \
                  patch.object(exporter, "SCHEDULE_PATH", schedule_path), patch.object(exporter, "OUT_PATH", output_path), \
                  patch.object(exporter, "date", FixedDate), patch.object(exporter, "datetime", FixedDateTime):
-                exporter.main()
+                exporter._research_export()
             return json.loads(output_path.read_text(encoding="utf-8"))
 
     def test_two_models_and_two_bookmakers_keep_provenance(self):
@@ -110,7 +119,7 @@ class ExportPathTests(unittest.TestCase):
                 pd.DataFrame([{"Date": "2026-12-12", "Time": "6:00 PM ET", "HomeTeam": "Auxerre",
                                "AwayTeam": "Toulouse", "Status": "TIMED"}]).to_csv(exporter.SCHEDULE_PATH, index=False)
                 with self.assertRaisesRegex(ValueError, "Invalid 1X2 distribution"):
-                    exporter.main()
+                    exporter._research_export()
             self.assertEqual(sentinel.read_text(encoding="utf-8"), '{"meta":{"generated_at":"prior"},"bets":[]}')
 
 if __name__ == "__main__":

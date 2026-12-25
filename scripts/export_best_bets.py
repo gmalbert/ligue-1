@@ -34,6 +34,7 @@ def _write(bets: list, notes: str = "") -> None:
             "season": SEASON,
         },
         "bets": bets,
+        "status": "release_hold" if notes.startswith("release_hold:") else "research_only",
     }
     if notes:
         payload["meta"]["notes"] = notes
@@ -95,6 +96,12 @@ def _slug(value: object) -> str:
 
 
 def main() -> None:
+    # Neither current model has passed production validation. Preserve research logs.
+    _write([], "release_hold: no validated production model; quote timestamps unverified")
+    return
+
+
+def _research_export() -> None:
     today = date.today()
 
     if not PREDS_PATH.exists():
