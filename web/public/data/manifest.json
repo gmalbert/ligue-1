@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:34:08.827502+00:00",
-  "source_revision": "5779d04981fdfada6008a7d3b08f871eb362b54e",
+  "generated_at": "2026-12-26T14:02:03.259875+00:00",
+  "source_revision": "3f2182d8b46eee5f2bde93061106215e5ed99a1f",
   "league": {
     "key": "ligue-1",
     "display_name": "Ligue 1",
@@ -20,12 +20,12 @@
     "overview": {
       "url": "/data/overview.json",
       "bytes": 17946,
-      "sha256": "d041f1e2358dcd4230ef67ba12f989c34d0f11d64a2eb68d45d94b7222771e27"
+      "sha256": "14a909f75918084494815928db6514e46b82a3460892bd96e34aba4f79efcb0c"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 183183,
-      "sha256": "45c877741ac00124999497f58f753abae7c4698c4ea421e739445b405c1717e0"
+      "bytes": 183176,
+      "sha256": "9ae52b1e90c243e7cf31302e66555066c817739b0953858d1a8e5a63a80c984f"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -45,7 +45,7 @@
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 449,
-      "sha256": "7d415d4c020425becb419d7c7024bd76358bb5c9e222432fad31f806ea413f12"
+      "sha256": "d2845421682683caf16c87f540737922b38d3f33938990d81c152f3a4685d5c0"
     },
     "teams": {
       "url": "/data/teams.json",
