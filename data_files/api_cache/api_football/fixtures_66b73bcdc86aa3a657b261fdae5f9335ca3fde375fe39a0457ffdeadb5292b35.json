@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T15:04:39+00:00",
+  "fetched_at": "2027-01-01T15:34:32+00:00",
   "path": "fixtures",
   "params": {
     "league": 61,
@@ -8,6 +8,6 @@
     "last": 24
   },
   "error": {
-    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+    "plan": "Free plans do not have access to this season, try from 2023 to 2025."
   }
 }
